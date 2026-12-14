@@ -1,0 +1,238 @@
+/* 1. Réinitialisation et styles de base */
+html { scroll-behavior: smooth; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #faf7f2;
+}
+h1, h2, h3, .logo {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* 2. Barre de navigation (Flexbox) */
+header {
+  background-color:#2c1618;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  padding: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #d4af37;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+}
+.logo img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #d4af37;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+.nav-links a:hover {
+  color:#d4af37 ;
+}
+
+#burger-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* 3. Section Accueil (.a) */
+.a {
+  background-color: #5c1922;
+  color: #fff;
+  text-align: center;
+  padding: 80px 16px;
+}
+
+.a h1 {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+/* 4. Sections générales (.s) */
+.s {
+  max-width: 1100px;
+  margin: auto;
+  padding: 48px 16px;
+}
+
+.s h2 {
+  text-align: center;
+  margin-bottom: 32px;
+  font-size: 29px;
+  color:#2c1618;
+}
+#apropos p {
+  text-align: center;
+  max-width: 720px;
+  margin: auto;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.8;
+  color: #4a3b3c;
+}
+
+/* 5. Grille des plats (CSS Grid + transition au survol) */
+.plats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap:24px;
+}
+
+.plat-card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  background-color: #fff;
+}
+
+.plat-card:hover {
+  transform: translateY(-5px);
+}
+
+.plat-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.plat-card h3,
+.plat-card p,
+.plat-card .prix {
+  padding: 0 16px;
+}
+
+.plat-card h3 {
+  margin-top: 16px;
+}
+
+.plat-card p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.plat-card .prix {
+  display: block;
+  font-weight: bold;
+  color: #8e2430;
+  margin-bottom: 16px;
+}
+
+/* 6. Formulaire de réservation */
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button {
+  width: 100%;
+  padding: 13px;
+  background-color: #5c1922;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #3d0f15;
+}
+
+#form-message {
+  margin-top: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* 7. Pied de page */
+footer {
+  background-color:#2c1618;
+  color: #fff;
+  text-align: center;
+  padding: 24px 16px;
+  margin-top: 32px;
+}
+
+/* 8. Responsive Mobile (Media Queries) */
+@media (max-width: 768px) {
+  #burger-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #2c1618;
+    padding: 16px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}

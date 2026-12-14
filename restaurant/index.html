@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solo-Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="#accueil" class="logo"><img src="images/logo.jpg" alt="Logo Solo-Restaurant">Solo-Restaurant</a>
+      <button id="burger-btn" aria-label="Ouvrir le menu">&#9776;</button>
+      <ul id="nav-links" class="nav-links" >
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">Carte des plats</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Section Accueil -->
+    <section id="accueil" class="a">
+      <h1>Bienvenue chez Solo Restaurant</h1>
+      <p>Une gastronomie raffinée préparée avec des produits nobles et frais</p>
+    </section>
+
+    <!-- 2. Section Carte des plats -->
+    <section id="carte" class="s">
+      <h2>Notre Carte</h2>
+      <div class="plats-grid">
+        <article class="plat-card">
+          <img src="images/plat1.jpg.jpg" alt="Raviolis au fromage">
+          <h3>Raviolis au fromage</h3>
+          <p>Pâtes fraîches maison farcies d'un mélange fondant de fromages affinés et sauce crémeuse.</p>
+          <span class="prix">30 DT</span>
+        </article>
+
+        <article class="plat-card">
+          <img src="images/plat2.jpg.jpg" alt="Viandes rouges et volailles nobles">
+          <h3>Viandes rouges &amp; volailles nobles</h3>
+          <p>Sélection de pièces tendres grillées à la perfection, accompagnées de légumes rôtis.</p>
+          <span class="prix">40 DT</span>
+        </article>
+
+        <article class="plat-card">
+          <img src="images/plat3.jpg.jpg" alt="Pavé de saumon grillé">
+          <h3>Saumon</h3>
+          <p>Pavé de saumon frais saisi au beurre citronné, servi avec sa purée maison.</p>
+          <span class="prix">56 DT</span>
+        </article>
+      </div>
+    </section>
+
+    <!--3. Section À propos-->
+    <section id="apropos" class="s">
+      <h2>À propos de nous</h2>
+      <p>Chez Solo Restaurant à La Marsa, notre chef sublime des produits d'exception dans une ambiance chaleureuse et élégante.</p>
+    </section>
+
+    <!-- 4. Section Réservation -->
+    <section id="reservation" class="s">
+      <h2>Réserver une table</h2>
+      <form id="res"  novalidate>
+        <div class="form-group">
+          <label for="nom">Nom complet :</label>
+          <input type="text" id="nom" name="nom" required>
+        </div>
+
+        <div class="form-group">
+          <label for="date">Date de réservation :</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+
+        <div class="form-group">
+          <label for="personnes">Nombre de personnes :</label>
+          <input type="number" id="personnes" name="personnes" min="1" max="20" required>
+        </div>
+
+        <button type="submit">Confirmer la réservation</button>
+        <p id="form-message" role="alert"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Solo Restaurant — Horaires : Mardi - Dimanche, de 12h00 à 00h00</p>
+    <p>Adresse : Avenue Habib Bourguiba, La Marsa | Tél : +216 71 010 045</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
