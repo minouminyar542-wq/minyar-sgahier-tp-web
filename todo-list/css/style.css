@@ -1,0 +1,177 @@
+/* 1. Réinitialisation de base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Mise en page globale (Flexbox) */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f9ff;
+  color: #1f2937;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+header, footer {
+  text-align: center;
+  margin: 24px 0;
+}
+header h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 32px;
+  color: #1e3a8a;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* 3. Carte principale de l'application */
+.todo-container {
+  background-color: palegreen;
+  width: 100%;
+  max-width: 500px;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Masquer visuellement le label tout en le gardant lisible pour l'accessibilité */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+/* 4. Formulaire d'ajout */
+#todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+#todo-input {
+  flex: 1;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+#add-btn {
+  padding: 11px 20px;
+  background-color: brown;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#add-btn:hover {
+  background-color:#5c2b29 ;
+}
+
+/* 5. Boutons de filtre */
+.filtres {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filtre-btn {
+  flex: 1;
+  padding: 7px;
+  background-color: green;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.filtre-btn.actif {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+/* 6. Compteur et liste des tâches */
+#compteur {
+  font-size: 18px;
+  color: #1e3a1e;
+  margin-bottom: 12px;
+  font-weight: 500;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+}
+
+#todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Style des futures tâches créées par le JS */
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  gap: 8px;
+}
+
+.todo-texte {
+  flex: 1;
+  cursor: pointer;
+  word-break: break-word;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Style barré quand la tâche est terminée */
+.todo-item.terminee .todo-texte {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.btn-action {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 5px 8px;
+  border-radius: 4px;
+}
+
+.btn-edit {
+  color: #16a34a;
+}
+
+.btn-delete {
+  color: #dc2626;
+}
+
+footer a {
+  color: #7c3aed;
+  text-decoration: none;
+}
+
+/* 7. Responsive mobile (Media Query) */
+@media (max-width: 480px) {
+  #todo-form {
+    flex-direction: column;
+  }
+}
