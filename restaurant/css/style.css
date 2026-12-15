@@ -78,26 +78,26 @@ letter-spacing: 1px;
   cursor: pointer;
 }
 
-/* 3. Section Accueil (.a) */
-.a {
+/* 3. Section Accueil (.banniere) */
+.banniere {
   background-color: #5c1922;
   color: #fff;
   text-align: center;
   padding: 80px 16px;
 }
 
-.a h1 {
+.banniere h1 {
   font-size: 40px;
   margin-bottom: 16px;
 }
-/* 4. Sections générales (.s) */
-.s {
+/* 4. Sections générales (.section) */
+.section {
   max-width: 1100px;
   margin: auto;
   padding: 48px 16px;
 }
 
-.s h2 {
+.section h2 {
   text-align: center;
   margin-bottom: 32px;
   font-size: 29px;
